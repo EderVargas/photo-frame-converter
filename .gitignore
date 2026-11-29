@@ -3,10 +3,13 @@
 venv/
 env/
 
-# Carpetas de trabajo (imágenes locales, no van al repo)
+# Carpetas de trabajo (imÃ¡genes locales, no van al repo)
 imagenes/
 convertidas/
 convertir/
+input/
+output/
+salida/
 
 # Python cache
 __pycache__/
@@ -19,3 +22,7 @@ __pycache__/
 # Sistema
 .DS_Store
 Thumbs.db
+
+.cursor/
+graphify-out/
+.cursorignore

@@ -5,6 +5,9 @@ El problema: los marcos digitales genéricos no leen las fotos de WhatsApp.
 La causa es una combinación de cosas: JPEG progresivo, perfiles ICC, metadatos
 EXIF complejos, resoluciones altas. Este script limpia todo eso y genera
 imágenes simples que el marco pueda leer sin problema.
+
+Para una carpeta con fotos y videos juntos, el comando es preparar.py.
+Este archivo solo convierte las imágenes.
 """
 
 import os
